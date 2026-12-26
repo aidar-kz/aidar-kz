@@ -14,4 +14,6 @@ Node.js, SQLite
 - An event-ingestion API with durable, client-scoped idempotency and atomic transactions.
 - 13 automated tests passed. Six simultaneous requests created one event; five replayed the stored result. Reusing a key with changed data returned HTTP 409.
 
+[Runnable Integration Lab source and tests](https://github.com/aidar-kz/integration-lab) are available in the public repository. The sanitized release includes three additional safety tests (16 total).
+
 Both are local demonstrations, not enterprise production deployments. No private data, credentials or internal addresses are included.
